@@ -1,0 +1,54 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #8c06586d;
+}
+
+.calc-box {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+    height: 70vh;
+    background: #0b539c;
+    border-radius: 20px;
+}
+
+h2 {
+    font-size: 40px;
+    color: yellow;
+}
+
+input {
+    background-color: black;
+    color: white;
+    width: 55%;
+    text-align: center;
+    padding: 10px;
+    margin: 10px 0;
+    font-size: 20px;
+}
+
+.button {
+    margin-left: 70px;
+}
+
+button {
+margin: 5px;
+    width: 40%;
+    padding: 10px;
+    display: flexbox;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.result {
+    margin: 15px;
+    font-size: 30px;
+    font-weight: bold;
+    color: white;
+    text-align: center;
+}
